@@ -1,0 +1,46 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore virtual environments
+venv/
+env/
+ENV/
+
+# Ignore Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Ignore model files (can be large)
+models/*.keras
+models/*.h5
+models/*.pb
+
+# Keep only the final TFLite model
+!models/*.tflite
+!models/class_names.txt
+
+# Ignore dataset images (can be large)
+dataset/*/
+
+# Ignore training outputs
+training/*.png
+training/*.log
+
+# Ignore media files
+*.mp4
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
